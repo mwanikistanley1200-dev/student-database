@@ -11,13 +11,13 @@ struct student {
 int main()
 {
     struct student s = {
-        .name = "John",
-        .last_name = "Doe",
+        .name = "Stanley",
+        .last_name = "Mwaniki",
         .course = 1,
-        .group = "XYZ132"
+        .group = "xyz_1"
     };
  
-    printf( "Name                |"
+    printf( "Name            |"
         "Last name           |"
         "Course  |"
         "Group\n");
